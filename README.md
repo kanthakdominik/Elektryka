@@ -1,8 +1,8 @@
 # Elektryka — od podstaw do rozdzielnicy i uprawnień SEP
 
-**Wersja do czytania w przeglądarce (wzory, wyszukiwarka, menu modułów): [kanthakdominik.github.io/Elektryka](https://kanthakdominik.github.io/Elektryka/)**
+**Wersja do czytania w przeglądarce (wzory, wyszukiwarka, menu modułów): [kanthakdominik.github.io/bazy-wiedzy/elektryka](https://kanthakdominik.github.io/bazy-wiedzy/elektryka/)**
 
-[← Wszystkie bazy wiedzy](https://kanthakdominik.github.io/)
+[← Wszystkie bazy wiedzy](https://kanthakdominik.github.io/bazy-wiedzy/)
 
 Otwarta baza wiedzy z elektryki ogólnej, pisana prostym językiem i z dużą liczbą zdjęć i schematów. Ma dwa cele:
 
@@ -52,13 +52,13 @@ Zasady:
 
 | Co | Do czego |
 |----|----------|
-| [Trening do egzaminu SEP](https://kanthakdominik.github.io/Elektryka/www/egzamin.html) ([plik](www/egzamin.html)) | 624 pytania i ok. 970 fiszek z liczbami w przeglądarce: filtr po zakresie (a)–(e), dozór, SN; postępy zapamiętane lokalnie |
+| [Trening do egzaminu SEP](https://kanthakdominik.github.io/bazy-wiedzy/elektryka/www/egzamin.html) ([plik](www/egzamin.html)) | 624 pytania i ok. 970 fiszek z liczbami w przeglądarce: filtr po zakresie (a)–(e), dozór, SN; postępy zapamiętane lokalnie |
 | [Egzaminy próbne](sep/egzaminy-probne.md) | 17 zestawów po 6 pytań (E, D, SN) z odpowiedziami pod `<details>` |
 | [Fiszki Anki](sep/anki/README.md) | dwie talie do importu: pytania (624) i liczby do zapamiętania (ok. 970) |
 | [Pułapki egzaminacyjne](sep/pulapki.md) | 47 typowych pomyłek: co się myli, jak jest naprawdę, link do tematu |
 | [Ściąga przepisów dla D](sep/sciaga-dozor.md) | akty, paragrafy i liczby do egzaminu na dozór |
 | [Zbiór zadań](ZADANIA.md) | 206 zadań i sytuacji z rozwiązaniami — 🧮 obliczeniowe i 🔎 do oceny |
-| [Kalkulatory](https://kanthakdominik.github.io/Elektryka/www/kalkulatory.html) ([plik](www/kalkulatory.html)) | prąd z mocy, przekrój i spadek napięcia, $Z_s$ dla B/C/D, bilans mocy, kompensacja cos φ |
+| [Kalkulatory](https://kanthakdominik.github.io/bazy-wiedzy/elektryka/www/kalkulatory.html) ([plik](www/kalkulatory.html)) | prąd z mocy, przekrój i spadek napięcia, $Z_s$ dla B/C/D, bilans mocy, kompensacja cos φ |
 | [Listy kontrolne](listy-kontrolne/README.md) | przed pracą, odbiór instalacji, kupno domu, przegląd rozdzielnicy, po burzy lub zalaniu, przed pomiarami |
 | [Wzory dokumentów](wzory/README.md) | protokół z pomiarów i opis rozdzielnicy |
 | [Przepisy i normy — indeks](PRZEPISY.md) | każdy akt i norma z listą tematów, które je cytują |

@@ -1,6 +1,6 @@
 # Konfiguracja strony GitHub Pages. Menu (nav) dopisuje tools/build_site.py.
 site_name: Elektryka — od podstaw do rozdzielnicy i uprawnień SEP
-site_url: https://kanthakdominik.github.io/Elektryka/
+site_url: https://kanthakdominik.github.io/bazy-wiedzy/elektryka/
 site_description: Otwarta baza wiedzy z elektryki po polsku — instalacja w domu i przygotowanie do egzaminu SEP (G1, E, do 1 kV, z pomiarami)
 repo_url: https://github.com/kanthakdominik/Elektryka
 repo_name: kanthakdominik/Elektryka

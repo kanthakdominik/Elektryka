@@ -2,7 +2,7 @@
 
 Jak wygląda egzamin na świadectwo kwalifikacyjne, co wpisać we wniosek i jak przygotować się z tego repozytorium.
 
-[← README](../README.md) · [zakres → moduły](zakres.md) · [bank pytań](pytania.md) · [egzaminy próbne](egzaminy-probne.md) · [trening online](https://kanthakdominik.github.io/Elektryka/www/egzamin.html) · [Anki](anki/README.md) · [pułapki](pulapki.md) · [ściąga D](sciaga-dozor.md) · [powtórka 48 h](powtorka-48h.md)
+[← README](../README.md) · [zakres → moduły](zakres.md) · [bank pytań](pytania.md) · [egzaminy próbne](egzaminy-probne.md) · [trening online](https://kanthakdominik.github.io/bazy-wiedzy/elektryka/www/egzamin.html) · [Anki](anki/README.md) · [pułapki](pulapki.md) · [ściąga D](sciaga-dozor.md) · [powtórka 48 h](powtorka-48h.md)
 
 > Podstawa prawna: art. 54 ustawy — Prawo energetyczne oraz [rozporządzenie Ministra Klimatu i Środowiska z 1 lipca 2022 r.](https://eli.gov.pl/api/acts/DU/2022/1392/text.html) (Dz.U. 2022 poz. 1392), dalej „rozporządzenie”. Potocznie mówi się „uprawnienia SEP”, bo większość komisji działa przy Stowarzyszeniu Elektryków Polskich, ale komisje powołane przez Prezesa URE działają też przy innych organizacjach.
 
@@ -95,7 +95,7 @@ Wyjątek dotyczy tylko obsługi — nie montażu, naprawy ani pomiarów. To czę
 1. Ustal, jakie punkty i rodzaje prac wpiszesz we wniosek.
 2. Przerób ścieżkę SEP z [ROADMAP.md](../ROADMAP.md) — w każdym temacie przeczytaj szczególnie „Liczby do zapamiętania” i „Pytania SEP”.
 3. Sprawdź pokrycie zakresu w [zakres.md](zakres.md).
-4. Odpowiadaj **na głos** na pytania z [pytania.md](pytania.md) — egzamin jest ustny i liczy się umiejętność wyjaśnienia. To samo w przeglądarce, z losowaniem i zapamiętywaniem słabych pytań: [trening](https://kanthakdominik.github.io/Elektryka/www/egzamin.html) ([plik](../www/egzamin.html)); w telefonie: [talie Anki](anki/README.md).
+4. Odpowiadaj **na głos** na pytania z [pytania.md](pytania.md) — egzamin jest ustny i liczy się umiejętność wyjaśnienia. To samo w przeglądarce, z losowaniem i zapamiętywaniem słabych pytań: [trening](https://kanthakdominik.github.io/bazy-wiedzy/elektryka/www/egzamin.html) ([plik](../www/egzamin.html)); w telefonie: [talie Anki](anki/README.md).
 5. Zrób kilka [egzaminów próbnych](egzaminy-probne.md) — zestawy jak na komisji, z odpowiedziami. Rachunki przećwicz w [zbiorze zadań](../ZADANIA.md).
 6. Dzień–dwa przed egzaminem: [powtorka-48h.md](powtorka-48h.md) i [pułapki egzaminacyjne](pulapki.md). Na dozór dodatkowo [ściąga przepisów](sciaga-dozor.md). Wszystko do druku: [pdf/sep-powtorka.pdf](../pdf/sep-powtorka.pdf).
 
