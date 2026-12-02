@@ -147,7 +147,7 @@ nav += pozycje([("Zakres → moduły", "sep/zakres.md"), ("Bank pytań", "sep/py
                 ("Egzaminy próbne", "sep/egzaminy-probne.md"), ("Pułapki egzaminacyjne", "sep/pulapki.md"),
                 ("Ściąga przepisów — dozór (D)", "sep/sciaga-dozor.md"), ("Powtórka 48 h", "sep/powtorka-48h.md"),
                 ("Fiszki Anki", "sep/anki/index.md")], 4)
-nav += ['    - "Trening online ↗": https://kanthakdominik.github.io/Elektryka/www/egzamin.html']
+nav += ['    - "Trening online ↗": https://kanthakdominik.github.io/bazy-wiedzy/elektryka/www/egzamin.html']
 for nazwa, moduly in czesci_modulow():
     nav.append(f'  - "{nazwa.replace(chr(34), chr(39))}":')
     for d in moduly:
@@ -162,7 +162,7 @@ nav += pozycje([("Zbiór zadań", "ZADANIA.md"), ("Listy kontrolne", "listy-kont
 nav += pozycje([(tytul(p).replace("Lista: ", ""), p) for p in glob_md("listy-kontrolne/*.md") if not p.endswith("README.md")], 4)
 nav += pozycje([("Wzory dokumentów", "wzory/index.md")], 4)
 nav += pozycje([(tytul(p), p) for p in glob_md("wzory/*.md") if not p.endswith("README.md")], 4)
-nav += ['    - "Kalkulatory ↗": https://kanthakdominik.github.io/Elektryka/www/kalkulatory.html']
+nav += ['    - "Kalkulatory ↗": https://kanthakdominik.github.io/bazy-wiedzy/elektryka/www/kalkulatory.html']
 nav += ["  - Materiały:"]
 nav += pozycje([("Przepisy i normy — indeks", "PRZEPISY.md"), ("Źródła", "RESOURCES.md"), ("Narzędzia i przyrządy", "NARZEDZIA.md"),
                 ("Słowniczek", "SLOWNICZEK.md"), ("PDF do druku", "pdf/index.md"),
@@ -172,6 +172,6 @@ os.makedirs(os.path.join(SRC, "javascripts"), exist_ok=True)
 shutil.copy(os.path.join(ROOT, "tools", "site", "mathjax.js"), os.path.join(SRC, "javascripts", "mathjax.js"))
 shutil.copy(os.path.join(ROOT, "tools", "site", "extra.css"), os.path.join(SRC, "javascripts", "extra.css"))
 konfig = open(os.path.join(ROOT, "tools", "site", "mkdocs.base.yml"), encoding="utf-8").read()
-nav += ['  - "← Wszystkie bazy wiedzy": https://kanthakdominik.github.io/']
+nav += ['  - "← Wszystkie bazy wiedzy": https://kanthakdominik.github.io/bazy-wiedzy/']
 open(os.path.join(OUT, "mkdocs.yml"), "w", encoding="utf-8").write(konfig.rstrip() + "\n\n" + "\n".join(nav) + "\n")
 print(f"stron: {len(pliki)}, katalog: {SRC}")
