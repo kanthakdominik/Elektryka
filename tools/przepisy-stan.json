@@ -1,6 +1,6 @@
 {
  "DU/1974/141": {
-  "data_zmiany": "2026-10-14T09:58:16",
+  "data_zmiany": "2026-11-18T08:19:13",
   "powiazane": [
    "Akty wykonawcze: DU/1974/213",
    "Akty wykonawcze: DU/1974/215",
@@ -1322,7 +1322,7 @@
   "w_mocy": "IN_FORCE"
  },
  "DU/1994/414": {
-  "data_zmiany": "2026-11-05T00:00:00",
+  "data_zmiany": "2026-12-01T11:32:23",
   "powiazane": [
    "Akty uznane za uchylone: DU/1970/211",
    "Akty uznane za uchylone: DU/1975/42",
@@ -1603,6 +1603,7 @@
    "Akty wykonawcze: DU/2025/739",
    "Akty wykonawcze: DU/2026/1225",
    "Akty wykonawcze: DU/2026/1461",
+   "Akty wykonawcze: DU/2026/1579",
    "Akty wykonawcze: DU/2026/223",
    "Akty wykonawcze: DU/2026/224",
    "Akty wykonawcze: DU/2026/226",
@@ -1787,7 +1788,7 @@
   "w_mocy": "IN_FORCE"
  },
  "DU/1997/348": {
-  "data_zmiany": "2026-10-28T00:00:00",
+  "data_zmiany": "2026-12-01T11:11:16",
   "powiazane": [
    "Akty uznane za uchylone: DU/1950/420",
    "Akty uznane za uchylone: DU/1984/244",
@@ -2352,7 +2353,7 @@
   "w_mocy": "IN_FORCE"
  },
  "DU/2015/478": {
-  "data_zmiany": "2026-10-16T00:00:00",
+  "data_zmiany": "2026-12-01T10:57:02",
   "powiazane": [
    "Akty uznane za uchylone: DU/2011/1117",
    "Akty uznane za uchylone: DU/2012/1229",
@@ -2556,5 +2557,7 @@
   "tytul": "Rozporządzenie Ministra Klimatu i Środowiska z dnia 22 marca 2023 r. w sprawie szczegółowych warunków funkcjonowania systemu elektroenergetycznego",
   "w_mocy": "IN_FORCE"
  },
- "_nowe_wt": []
+ "_nowe_wt": [
+  "DU/2026/1579 — Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych"
+ ]
 }
